@@ -1,0 +1,21 @@
+{
+  "name": "roger-personal-marketplace",
+  "owner": {
+    "name": "Roger Spencer"
+  },
+  "metadata": {
+    "description": "Roger's personal Claude Code plugins",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "rogers-claude-skills-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/roger-spencer/personal-claude-skills.git"
+      },
+      "description": "Roger's Claude Skills: Jasper reports, eCourt portal, release notes, and widgets",
+      "version": "1.0.0"
+    }
+  ]
+}
